@@ -1,0 +1,101 @@
+Design#,Shield_Composition,Total_Weight_kg,Used_in,Radiation_Attenuated,Attenuation_%
+1,"Hydrogen (in polyethylene, water) (12.6kg); Lead (38.38kg); Tantalum (39.33kg)",90.31,Space Station Module,Trapped Electrons (Van Allen belts),71.2
+2,Tantalum (8.46kg),8.46,Mars Mission Capsule,Solar Particle Events (SPEs),92.7
+3,Tantalum (20.09kg); Tungsten (42.23kg),62.32,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),44.2
+4,"Hydrogen (in polyethylene, water) (21.92kg); Aluminum (3.34kg); Carbon (in polyethylene, Kevlar) (16.19kg)",41.45,Mars Mission Capsule,Solar Particle Events (SPEs),75.1
+5,Aluminum (15.99kg); Tantalum (34.28kg),50.27,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),89.7
+6,Lead (14.29kg); Tantalum (5.53kg),19.82,Space Station Module,Trapped Electrons (Van Allen belts),32.6
+7,"Hydrogen (in polyethylene, water) (46.1kg); Tantalum (32.09kg)",78.19,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),39.5
+8,Tantalum (45.41kg); Boron (in BNNTs) (5.19kg),50.6,Deep Space Probe,Galactic Cosmic Rays (GCRs),75.0
+9,"Nitrogen (in Kevlar, BNNTs) (5.84kg); Aluminum (25.28kg); Tungsten (38.53kg)",69.65,Space Station Module,Trapped Electrons (Van Allen belts),48.7
+10,Lead (33.0kg),33.0,Deep Space Probe,Galactic Cosmic Rays (GCRs),69.1
+11,Tantalum (27.83kg),27.83,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),76.5
+12,"Lead (17.53kg); Boron (in BNNTs) (15.93kg); Aluminum (5.4kg); Hydrogen (in polyethylene, water) (26.87kg)",65.73,Lunar Lander,Secondary Neutrons,32.8
+13,"Carbon (in polyethylene, Kevlar) (27.84kg); Tungsten (2.69kg); Nitrogen (in Kevlar, BNNTs) (12.44kg)",42.97,Lunar Lander,Secondary Neutrons,53.2
+14,"Nitrogen (in Kevlar, BNNTs) (32.59kg)",32.59,Lunar Lander,Secondary Neutrons,55.8
+15,"Hydrogen (in polyethylene, water) (48.84kg); Aluminum (10.12kg); Boron (in BNNTs) (23.17kg); Carbon (in polyethylene, Kevlar) (37.45kg)",119.58,Lunar Lander,Secondary Neutrons,45.3
+16,Tungsten (12.66kg); Lead (36.14kg); Tantalum (1.08kg),49.88,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),58.1
+17,Tungsten (8.87kg); Tantalum (19.03kg); Lead (37.49kg),65.39,Mars Mission Capsule,Solar Particle Events (SPEs),51.4
+18,Lead (13.38kg); Tungsten (10.43kg),23.81,Mars Mission Capsule,Solar Particle Events (SPEs),20.6
+19,"Tantalum (49.96kg); Hydrogen (in polyethylene, water) (36.96kg); Boron (in BNNTs) (27.14kg)",114.06,Mars Mission Capsule,Solar Particle Events (SPEs),75.7
+20,"Tungsten (21.5kg); Nitrogen (in Kevlar, BNNTs) (11.63kg)",33.13,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),39.5
+21,Boron (in BNNTs) (17.32kg),17.32,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),30.3
+22,"Tungsten (23.62kg); Nitrogen (in Kevlar, BNNTs) (10.9kg)",34.52,Lunar Lander,Secondary Neutrons,42.6
+23,"Nitrogen (in Kevlar, BNNTs) (18.23kg)",18.23,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),61.5
+24,"Tantalum (43.15kg); Nitrogen (in Kevlar, BNNTs) (26.09kg); Aluminum (18.35kg); Boron (in BNNTs) (30.47kg)",118.06,Space Station Module,Trapped Electrons (Van Allen belts),92.7
+25,"Nitrogen (in Kevlar, BNNTs) (38.93kg); Carbon (in polyethylene, Kevlar) (4.71kg)",43.64,Lunar Lander,Secondary Neutrons,61.5
+26,Tungsten (47.85kg),47.85,Space Station Module,Trapped Electrons (Van Allen belts),42.5
+27,"Hydrogen (in polyethylene, water) (13.19kg); Tungsten (39.76kg); Nitrogen (in Kevlar, BNNTs) (15.63kg)",68.58,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),58.4
+28,Aluminum (41.67kg); Tungsten (6.62kg); Tantalum (33.94kg),82.23,Deep Space Probe,Galactic Cosmic Rays (GCRs),61.1
+29,Tungsten (43.21kg),43.21,Lunar Lander,Secondary Neutrons,56.2
+30,Aluminum (36.92kg); Lead (45.95kg),82.87,Deep Space Probe,Galactic Cosmic Rays (GCRs),69.1
+31,"Carbon (in polyethylene, Kevlar) (33.93kg); Tantalum (18.82kg); Lead (38.66kg); Hydrogen (in polyethylene, water) (21.4kg)",112.81,Mars Mission Capsule,Solar Particle Events (SPEs),90.4
+32,Lead (5.63kg),5.63,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),68.9
+33,"Carbon (in polyethylene, Kevlar) (39.6kg)",39.6,Mars Mission Capsule,Solar Particle Events (SPEs),83.9
+34,Tungsten (26.46kg); Aluminum (4.31kg),30.77,Space Station Module,Trapped Electrons (Van Allen belts),23.5
+35,Tungsten (35.96kg); Aluminum (5.17kg),41.13,Lunar Lander,Secondary Neutrons,92.1
+36,Boron (in BNNTs) (26.72kg); Aluminum (19.65kg); Tantalum (6.6kg),52.97,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),70.2
+37,"Aluminum (6.36kg); Boron (in BNNTs) (49.5kg); Hydrogen (in polyethylene, water) (30.54kg)",86.4,Space Station Module,Trapped Electrons (Van Allen belts),45.8
+38,"Nitrogen (in Kevlar, BNNTs) (8.87kg); Aluminum (26.96kg)",35.83,Lunar Lander,Secondary Neutrons,20.0
+39,Aluminum (34.94kg); Boron (in BNNTs) (49.39kg),84.33,Deep Space Probe,Galactic Cosmic Rays (GCRs),26.0
+40,Tungsten (1.78kg),1.78,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),21.2
+41,"Nitrogen (in Kevlar, BNNTs) (39.32kg); Lead (11.32kg)",50.64,Lunar Lander,Secondary Neutrons,72.4
+42,"Hydrogen (in polyethylene, water) (20.9kg); Nitrogen (in Kevlar, BNNTs) (37.85kg)",58.75,Space Station Module,Trapped Electrons (Van Allen belts),85.4
+43,"Lead (28.6kg); Hydrogen (in polyethylene, water) (40.9kg); Aluminum (48.46kg); Carbon (in polyethylene, Kevlar) (14.17kg)",132.13,Mars Mission Capsule,Solar Particle Events (SPEs),40.7
+44,Lead (11.59kg); Boron (in BNNTs) (17.53kg); Aluminum (5.6kg),34.72,Mars Mission Capsule,Solar Particle Events (SPEs),36.0
+45,"Boron (in BNNTs) (1.64kg); Hydrogen (in polyethylene, water) (16.33kg); Lead (41.1kg); Tantalum (45.24kg)",104.31,Space Station Module,Trapped Electrons (Van Allen belts),20.9
+46,Lead (16.42kg); Tungsten (45.63kg),62.05,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),87.8
+47,"Nitrogen (in Kevlar, BNNTs) (47.86kg); Lead (41.49kg); Boron (in BNNTs) (34.09kg); Tungsten (42.66kg)",166.1,Deep Space Probe,Galactic Cosmic Rays (GCRs),94.2
+48,"Carbon (in polyethylene, Kevlar) (40.12kg); Nitrogen (in Kevlar, BNNTs) (46.33kg); Tantalum (8.51kg); Aluminum (8.02kg)",102.98,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),20.6
+49,"Carbon (in polyethylene, Kevlar) (48.56kg); Boron (in BNNTs) (7.67kg)",56.23,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),50.2
+50,"Aluminum (41.27kg); Hydrogen (in polyethylene, water) (37.46kg); Lead (34.32kg)",113.05,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),64.2
+51,"Boron (in BNNTs) (31.5kg); Nitrogen (in Kevlar, BNNTs) (4.33kg); Tungsten (34.88kg); Tantalum (37.67kg)",108.38,Lunar Lander,Secondary Neutrons,52.0
+52,Boron (in BNNTs) (25.07kg),25.07,Lunar Lander,Secondary Neutrons,66.8
+53,"Tungsten (17.19kg); Hydrogen (in polyethylene, water) (32.24kg)",49.43,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),32.0
+54,"Tungsten (26.86kg); Lead (22.83kg); Nitrogen (in Kevlar, BNNTs) (37.33kg)",87.02,Mars Mission Capsule,Solar Particle Events (SPEs),81.6
+55,Boron (in BNNTs) (20.81kg),20.81,Lunar Lander,Secondary Neutrons,93.4
+56,"Carbon (in polyethylene, Kevlar) (36.25kg)",36.25,Deep Space Probe,Galactic Cosmic Rays (GCRs),67.4
+57,Boron (in BNNTs) (45.87kg); Lead (20.69kg),66.56,Deep Space Probe,Galactic Cosmic Rays (GCRs),41.5
+58,"Boron (in BNNTs) (9.9kg); Hydrogen (in polyethylene, water) (39.92kg); Tungsten (37.81kg)",87.63,Mars Mission Capsule,Solar Particle Events (SPEs),92.6
+59,Tungsten (39.87kg),39.87,Mars Mission Capsule,Solar Particle Events (SPEs),32.4
+60,"Nitrogen (in Kevlar, BNNTs) (18.47kg); Boron (in BNNTs) (10.36kg); Tantalum (49.58kg)",78.41,Space Station Module,Trapped Electrons (Van Allen belts),26.0
+61,"Aluminum (18.56kg); Carbon (in polyethylene, Kevlar) (42.35kg)",60.91,Lunar Lander,Secondary Neutrons,94.5
+62,"Carbon (in polyethylene, Kevlar) (38.52kg); Lead (27.97kg); Hydrogen (in polyethylene, water) (2.27kg)",68.76,Deep Space Probe,Galactic Cosmic Rays (GCRs),68.3
+63,"Lead (7.55kg); Hydrogen (in polyethylene, water) (15.84kg); Tungsten (13.83kg); Carbon (in polyethylene, Kevlar) (41.22kg)",78.44,Mars Mission Capsule,Solar Particle Events (SPEs),65.8
+64,"Nitrogen (in Kevlar, BNNTs) (18.9kg); Lead (36.48kg)",55.38,Deep Space Probe,Galactic Cosmic Rays (GCRs),91.9
+65,"Carbon (in polyethylene, Kevlar) (15.83kg)",15.83,Mars Mission Capsule,Solar Particle Events (SPEs),84.9
+66,"Hydrogen (in polyethylene, water) (6.47kg)",6.47,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),27.7
+67,Boron (in BNNTs) (41.95kg); Lead (4.51kg); Aluminum (11.17kg),57.63,Mars Mission Capsule,Solar Particle Events (SPEs),38.0
+68,"Aluminum (18.9kg); Lead (36.5kg); Tantalum (22.01kg); Hydrogen (in polyethylene, water) (43.6kg)",121.01,Deep Space Probe,Galactic Cosmic Rays (GCRs),94.9
+69,Tantalum (28.96kg); Boron (in BNNTs) (15.16kg),44.12,Space Station Module,Trapped Electrons (Van Allen belts),60.3
+70,Tantalum (40.12kg),40.12,Space Station Module,Trapped Electrons (Van Allen belts),20.6
+71,"Hydrogen (in polyethylene, water) (5.85kg); Aluminum (37.1kg); Boron (in BNNTs) (22.83kg)",65.78,Deep Space Probe,Galactic Cosmic Rays (GCRs),28.3
+72,"Tungsten (32.57kg); Hydrogen (in polyethylene, water) (10.88kg); Lead (14.12kg)",57.57,Lunar Lander,Secondary Neutrons,33.2
+73,Lead (32.54kg); Aluminum (27.9kg); Tantalum (16.61kg),77.05,Lunar Lander,Secondary Neutrons,34.3
+74,Lead (11.33kg),11.33,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),22.0
+75,"Tungsten (32.46kg); Hydrogen (in polyethylene, water) (37.27kg); Boron (in BNNTs) (17.47kg)",87.2,Space Station Module,Trapped Electrons (Van Allen belts),24.1
+76,Tantalum (42.99kg); Aluminum (17.83kg); Boron (in BNNTs) (11.77kg),72.59,Space Station Module,Trapped Electrons (Van Allen belts),25.3
+77,"Hydrogen (in polyethylene, water) (6.43kg)",6.43,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),34.9
+78,Tantalum (42.24kg); Aluminum (9.26kg); Tungsten (3.41kg),54.91,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),46.4
+79,"Hydrogen (in polyethylene, water) (49.0kg); Tungsten (44.44kg); Nitrogen (in Kevlar, BNNTs) (17.42kg)",110.86,Lunar Lander,Secondary Neutrons,85.1
+80,"Hydrogen (in polyethylene, water) (40.95kg); Tantalum (3.67kg); Tungsten (4.32kg)",48.94,Space Station Module,Trapped Electrons (Van Allen belts),90.8
+81,Tungsten (8.1kg); Lead (10.74kg); Tantalum (35.56kg),54.4,Space Station Module,Trapped Electrons (Van Allen belts),30.8
+82,Tungsten (26.2kg); Tantalum (49.97kg),76.17,Mars Mission Capsule,Solar Particle Events (SPEs),55.0
+83,Tungsten (7.86kg),7.86,Lunar Lander,Secondary Neutrons,82.7
+84,"Tantalum (40.82kg); Nitrogen (in Kevlar, BNNTs) (17.66kg); Hydrogen (in polyethylene, water) (24.18kg); Tungsten (28.93kg)",111.59,Deep Space Probe,Galactic Cosmic Rays (GCRs),46.2
+85,"Hydrogen (in polyethylene, water) (46.64kg); Aluminum (14.88kg); Lead (12.75kg)",74.27,Mars Mission Capsule,Solar Particle Events (SPEs),31.0
+86,"Aluminum (31.56kg); Tungsten (18.42kg); Carbon (in polyethylene, Kevlar) (3.83kg)",53.81,Mars Mission Capsule,Solar Particle Events (SPEs),79.9
+87,Lead (25.18kg); Tungsten (35.03kg),60.21,Space Station Module,Trapped Electrons (Van Allen belts),43.1
+88,"Tantalum (21.17kg); Carbon (in polyethylene, Kevlar) (40.91kg); Tungsten (25.5kg)",87.58,Mars Mission Capsule,Solar Particle Events (SPEs),63.0
+89,Boron (in BNNTs) (8.21kg),8.21,Space Station Module,Trapped Electrons (Van Allen belts),38.5
+90,"Boron (in BNNTs) (49.54kg); Lead (30.0kg); Nitrogen (in Kevlar, BNNTs) (33.74kg)",113.28,Deep Space Probe,Galactic Cosmic Rays (GCRs),55.7
+91,"Hydrogen (in polyethylene, water) (18.12kg); Nitrogen (in Kevlar, BNNTs) (40.66kg); Tantalum (26.37kg)",85.15,Lunar Lander,Secondary Neutrons,54.7
+92,"Carbon (in polyethylene, Kevlar) (43.64kg)",43.64,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),64.8
+93,"Nitrogen (in Kevlar, BNNTs) (7.87kg)",7.87,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),57.3
+94,"Tantalum (13.39kg); Carbon (in polyethylene, Kevlar) (45.09kg)",58.48,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),76.1
+95,"Nitrogen (in Kevlar, BNNTs) (32.6kg); Hydrogen (in polyethylene, water) (12.76kg)",45.36,Space Station Module,Trapped Electrons (Van Allen belts),56.1
+96,"Tantalum (31.78kg); Nitrogen (in Kevlar, BNNTs) (4.11kg)",35.89,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),94.6
+97,"Carbon (in polyethylene, Kevlar) (40.21kg)",40.21,Earth-orbiting Satellite,Trapped Protons (Van Allen belts),84.6
+98,"Tantalum (17.06kg); Tungsten (33.61kg); Carbon (in polyethylene, Kevlar) (17.02kg)",67.69,Space Station Module,Trapped Electrons (Van Allen belts),43.6
+99,"Boron (in BNNTs) (43.79kg); Hydrogen (in polyethylene, water) (15.16kg); Carbon (in polyethylene, Kevlar) (4.99kg)",63.94,Deep Space Probe,Galactic Cosmic Rays (GCRs),86.9
+100,Tantalum (46.49kg),46.49,Lunar Lander,Secondary Neutrons,58.9
